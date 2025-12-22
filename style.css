@@ -1,0 +1,37 @@
+body{
+    background-image: radial-gradient(circle 1000px at center, rgb(86, 86, 86),rgb(0, 0, 0));
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+form{
+    padding: 10px;
+    background: rgba(255, 255, 255, 0.1) ;
+    width: 80%;
+    border-radius: 7px;
+    border: dashed 2px rgb(131, 128, 128) ;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+form input{
+    background-color: antiquewhite;
+    border: none;
+    border-radius: 8px;
+    padding: 5px 10px;
+    display: flex;
+    flex-basis: 200px;
+    flex-grow: 1;
+    outline: none;
+   
+}
+form button{
+    border: none;
+    border-radius: 10px;
+    flex-basis: 30px;
+    flex-grow: 1;
+    padding: 5px 10px;
+    cursor: pointer;
+    box-shadow:  0 0 5px white;
+}

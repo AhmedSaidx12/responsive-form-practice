@@ -16,7 +16,7 @@ form{
     gap: 5px;
 }
 form input{
-    background-color: antiquewhite;
+    background-color: rgb(180, 115, 30);
     border: none;
     border-radius: 8px;
     padding: 5px 10px;
